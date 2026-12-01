@@ -1,0 +1,24 @@
+*lvim-hex.txt*  A full hex editor for Neovim
+
+The README.md has the whole description: the keys, the commands, the options.
+This file is the short form.
+
+COMMANDS                                                      *lvim-hex-commands*
+
+  :LvimHex[!] [file]        open a file as bytes        :LvimHexText    open it as text
+  :LvimHexGoto {offset}     0x1f4, 500, +16, 50%, $
+  :LvimHexSearch {pattern}  hex "7f 45 ?? 46", "text", u16:513, f32:1.5
+  :LvimHexReplace {a} / {b} every match, one undo step
+  :LvimHexYank [format]     hex ascii c base64 bin escaped
+  :LvimHexFill {byte}       :LvimHexWidth [n]       :LvimHexInspector
+
+KEYS                                                              *lvim-hex-keys*
+
+  h l j k w b 0 $ gg G go   move          <Tab>   hex / ASCII pane
+  i a I A                   insert        R r     replace
+  x X dd  y yy gy{h a c b B e}  p P gp  u <C-r>
+  v V o  f ~ gx gR          selection and what to do with it
+  / ? n N *   m' ''         search, marks
+  gi ge gW gu               inspector, endian, width, case
+
+ vim:tw=78:ft=help:norl:
