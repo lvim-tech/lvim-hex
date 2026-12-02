@@ -3,8 +3,8 @@
 ---@module "lvim-hex.pack"
 
 return {
-    requires = {},
-    optional = {
+    requires = {
         "lvim-tech/lvim-utils",
     },
+    optional = {},
 }

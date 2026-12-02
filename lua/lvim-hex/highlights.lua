@@ -52,11 +52,7 @@ function M.setup()
         return
     end
     done = true
-    local ok, hl = pcall(require, "lvim-utils.highlight")
-    if not ok or not hl.bind then
-        link_defaults()
-        return
-    end
+    local hl = require("lvim-utils.highlight")
     hl.bind(function(c)
         local blend = hl.blend
         local function chip(color)
