@@ -22,11 +22,13 @@ a fraction of a second, and an insert or a delete in the middle costs nothing. U
 
 ## Install
 
-lazy.nvim / lvim-pack style, nothing to build:
+Requires [`lvim-utils`](https://github.com/lvim-tech/lvim-utils). lazy.nvim / lvim-pack style, nothing to build:
 
 ```lua
-{ "lvim-tech/lvim-hex", cmd = "LvimHex", opts = {} }
+{ "lvim-tech/lvim-hex", dependencies = { "lvim-tech/lvim-utils" }, cmd = "LvimHex", opts = {} }
 ```
+
+lvim-pack installs the required plugin by itself (from `lua/lvim-hex/pack.lua`); other managers need the `dependencies` entry.
 
 `opts` (all optional):
 
@@ -50,7 +52,7 @@ require("lvim-hex").setup({
 ```
 
 Highlights (`LvimHexNull`, `Print`, `Space`, `High`, `Control`, `Offset`, `OffsetCurrent`, `Changed`, `Search`, `Visual`, `Mark`, `Cursor`,
-`CursorAlt`) link to standard groups, and take the palette of `lvim-colorscheme` when it is there.
+`CursorAlt`) link to standard groups, and take the live palette of `lvim-utils`.
 
 ## Commands
 

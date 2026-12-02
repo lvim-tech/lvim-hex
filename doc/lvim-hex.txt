@@ -3,6 +3,8 @@
 The README.md has the whole description: the keys, the commands, the options.
 This file is the short form.
 
+Requires lvim-utils.
+
 COMMANDS                                                      *lvim-hex-commands*
 
   :LvimHex[!] [file]        open a file as bytes        :LvimHexText    open it as text
